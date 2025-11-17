@@ -1,0 +1,55 @@
+				
+header, footer { background-color : #8f0115; 
+				color: white;
+				font-family: Arial;
+				font-size: 24px;
+				text-align: center;
+				width:1200px;
+				}
+				
+h2  { background-color : #8f0115; 
+				color: white;
+				font-family: Arial;
+				font-size: 24px;
+				text-align: center;
+				width:1200px;
+				}
+				
+body{			background-color: #D3D3D3;
+				font-family: Arial;
+				color: black;
+				font-size: 16px;
+				width: 750px;
+				}
+				
+table {
+	width:1100px;
+	text-align: center;
+	border-collapse : collapse;
+}
+
+th, td {
+	padding: 10px;
+}
+
+thead th{
+	background-color: #8f0115;
+	color: white;
+	text-transform : uppercase;
+}
+	
+tbody tr:nth-child(even) {
+	background-color: #f9f9f9;
+}
+
+tbody tr:hover {
+	background-color: #F7DFC2;
+}
+
+img {
+	width: 400px;
+	height: 300px;
+	border-radius: 10px;
+	object-fit: cover;
+}
+
